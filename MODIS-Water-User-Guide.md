@@ -94,7 +94,7 @@ This documentation shows how to run the MODIS Water MOD44W Version 7 annual wate
 generation application. The MOD44W Version 7 is derived using a random forest classifier
 trained with MODIS data and validated with the Version 6 MOD44W data product. The annual
 water mask product (MOD44W) is derived from combining individual day water mask predictions.
-The input for the random forest classifier in order to generate the individual day water
+The input for the decision tree classifier in order to generate the individual day water
 mask prediction is the MOD09GA and MOD09GQ data products. Once the individual day water
 mask predictions have been predicted, the annual product is generated. This is the unprocessed
 result. Once the annual product has been generated, the result is processed with input from
