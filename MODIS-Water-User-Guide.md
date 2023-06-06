@@ -74,7 +74,7 @@ $ python <path_modis_water_code_base>/modis_water/view/EndToEndModisWaterCLV.py 
     -o /path/to/output/directory
 ```
 
-### NEW (USE THIS INSTEAD)
+### NEW (USE THIS INSTEAD PLEASE)
 
 ```shell
 $ python <path_modis_water_code_base>/modis_water/view/EndToEndModisWaterCLV.py \
